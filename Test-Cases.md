@@ -16,3 +16,4 @@
 | TC11 | testDeleteRecipe() | Test that the recipe is deleted correctly. | No |
 | TC12 | testDeleteNonExistentRecipe() | Test that recipes cannot be deleted if it does not exist. | No |
 | TC13 | testEditRecipe() | Test that the recipe is edited correctly, and the values inside are changed correctly. The recipe name must not be changed. | No |
+| TC14 | testCheckingInventory() | Test that the inventory checking displays the ingredients correctly. | Yes |
