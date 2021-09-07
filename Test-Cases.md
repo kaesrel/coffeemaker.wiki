@@ -17,3 +17,10 @@
 | TC12 | testDeleteNonExistentRecipe() | Test that recipes cannot be deleted if it does not exist. | No |
 | TC13 | testEditRecipe() | Test that the recipe is edited correctly, and the values inside are changed correctly. The recipe name must not be changed. | No |
 | TC14 | testCheckingInventory() | Test that the inventory checking displays the ingredients correctly. | Yes |
+| TC15 | testAddCoffee() | Test that the coffee is added into inventory correctly and InventoryException is thrown when given invalid value(s). | Yes |
+| TC16 | testAddMilk() | " " milk " " | Yes |
+| TC17 | testAddSugar() | " " sugar " " | No |
+| TC18 | testAddChocolate() | " " chocolate " " | Yes |
+| TC19 | testSetInvalidIngredients() | Test that the inventory will not set invalid value to ingredients. | Yes |  
+| TC20 | testMakeNonExistentCoffee() | Test that a coffee will not be created without a valid recipe. | Yes |
+| TC21 | testEditNonExistentRecipe() | Test that a non-existent recipe cannot be edited, and no new recipe will be added/created upon editing a non-existent recipe. | Yes |
