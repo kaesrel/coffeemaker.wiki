@@ -1,5 +1,6 @@
 ### Setup/Preconditions
 + A coffee maker object and 4 Recipes are created beforehand.
++ For the test doubles, an inventory object and mock Recipebook are created beforehand.
 
 | TestID | Name | Description | Passed? |
 |--------|------|-------------|---------|
@@ -24,3 +25,9 @@
 | TC19 | testSetInvalidIngredients() | Test that the inventory will not set invalid value to ingredients. | Yes |  
 | TC20 | testMakeNonExistentCoffee() | Test that a coffee will not be created without a valid recipe. | Yes |
 | TC21 | testEditNonExistentRecipe() | Test that a non-existent recipe cannot be edited, and no new recipe will be added/created upon editing a non-existent recipe. | Yes |
+| TC22 | testMultipleCoffeeMaker() | Test that multiple coffee makers works independently and correctly. The variables must not be shared among coffee maker objects. | No |
+| TC23 | testMockMakeCoffee() | Test that a coffee is made correctly and ingredients are used correctly. The amount of ingredients remaining must be correctly. | No |
+| TC24 | testMockMakeCoffeeWithoutEnoughIngredients() | Test that the coffee will not be made without enough ingredients. The change (payment) returned must remain the same. | Yes |
+| TC25 | testMockMakeCoffeeWithoutEnoughPayment() | " " enough payment. " " | Yes |
+| TC26 | testMockMakeCoffeeWithNonExistentRecipe() | Test that the CoffeeMaker handles creating non-existent coffee correctly. | Yes |
+| TC27 | testSpyRecipeCallCorrectly() | Test that the appropriate calls/invocations are made by Inventory to Recipe, especially for the getAmtXxx() method. | Yes |
